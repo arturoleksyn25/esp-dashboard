@@ -1,0 +1,9 @@
+.chart-container {
+  position: relative;
+}
+
+.chart-container .reset-button {
+  position: absolute;
+  right: 0;
+}
+
